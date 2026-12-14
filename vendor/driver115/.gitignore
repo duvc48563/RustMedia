@@ -1,0 +1,14 @@
+/target
+*.log
+
+# 基准目录: 只提交脚本与报告, 凭据/虚拟环境/抓下来的样本不进仓库
+bench/.venv/
+bench/out/
+bench/cookie.txt
+bench/config.yaml
+bench/pickcode.txt
+bench/*.jsonl
+bench/real_*.json
+bench/sealed.json
+__pycache__/
+*.pyc

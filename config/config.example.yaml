@@ -1,0 +1,543 @@
+app_version: 1.0.60
+archive_config:
+  cache_expire_time: 24
+  capturing_group_links: []
+  custom_capturing_groups: []
+  custom_keywords: []
+  custom_release_groups: []
+  custom_render_words: []
+  custom_words_update_time: 30 2 * * *
+  enable_similarity_match: true
+  enable_tmdbinfo_persist: true
+  enable_word_search: false
+  keyword_links: []
+  release_group_links: []
+  render_word_links: []
+  similarity_threshold: 0.85
+  transfer_history_cleanup_cron: 0 3 * * *
+  transfer_history_cleanup_days: 30
+  transfer_history_cleanup_switch: false
+backup: {}
+clean_115: []
+cloud_drive_config:
+  api_token: ''
+  cloud_drive_root_dir: ''
+  host: 'http://127.0.0.1:19798'
+  message_listener_dir: ''
+  message_listener_enabled: false
+  password: ''
+  port: ''
+  username: ''
+cloud_drive_transfer_refresh_dir:
+  cloud_115: []
+  cloud_123: []
+  cloud_189: []
+  cloud_alipan: []
+  cloud_guangya: []
+  cloud_quark: []
+cloud_mount_watcher:
+  cloud_dir: ''
+  observer_type: Observer
+  switch: false
+cloud_status: []
+cloud_watcher: []
+cover_maker:
+- background_color_enabled: true
+  chinese_enabled: true
+  chinese_font: 思源黑体-粗
+  chinese_font_size: 60
+  display_name: 斜向轮播
+  english_enabled: true
+  english_font: Melete-Bold
+  english_font_size: 25
+  font_color_enabled: false
+  name: 斜向轮播
+  needs_background_image: false
+  required_images: 9
+  search_range: 100
+  template_name: diagonal_carousel
+  total_frames: 230
+  variant: color
+- background_color_enabled: false
+  chinese_enabled: false
+  chinese_font: 思源黑体-粗
+  chinese_font_size: 60
+  display_name: 横向轮播
+  english_enabled: false
+  english_font: Melete-Bold
+  english_font_size: 25
+  font_color_enabled: false
+  name: 横向轮播
+  needs_background_image: false
+  required_images: 5
+  search_range: 150
+  template_name: horizontal_carousel
+  total_frames: 360
+  variant: plain
+- background_color_enabled: false
+  chinese_enabled: true
+  chinese_font: 思源黑体-粗
+  chinese_font_size: 60
+  display_name: 背景轮播
+  english_enabled: true
+  english_font: Melete-Bold
+  english_font_size: 25
+  font_color_enabled: true
+  name: 背景轮播
+  needs_background_image: true
+  required_images: 7
+  search_range: 150
+  template_name: background_carousel
+  total_frames: 400
+  variant: background
+- background_color_enabled: false
+  chinese_enabled: true
+  chinese_font: 思源黑体-粗
+  chinese_font_size: 60
+  display_name: 背景轮播2
+  english_enabled: true
+  english_font: Melete-Bold
+  english_font_size: 25
+  font_color_enabled: true
+  name: 背景轮播2
+  needs_background_image: true
+  required_images: 6
+  search_range: 150
+  template_name: background_carousel_2
+  total_frames: 400
+  variant: background
+- background_color_enabled: false
+  chinese_enabled: true
+  chinese_font: 思源黑体-粗
+  chinese_font_size: 70
+  display_name: 聚光轮播
+  english_enabled: true
+  english_font: Melete-Bold
+  english_font_size: 20
+  font_color_enabled: false
+  name: 聚光轮播
+  needs_background_image: false
+  required_images: 10
+  search_range: 150
+  template_name: spotlight_rail
+  total_frames: 360
+  variant: plain
+cover_maker_scheduled: ''
+custom_background_color: {}
+custom_font_color: {}
+custom_words: {}
+delete_empty_folder_config: []
+discover_doulist_imports: []
+discover_file_tags: []
+discover_playback_state: []
+docker_copilot_helper:
+  auto_update_cron: ''
+  auto_update_list: []
+  auto_update_notify: true
+  backup_cron: ''
+  backups_notify: false
+  container_name_mapping: ''
+  delete_images: false
+  enabled: true
+  host: 'http://127.0.0.1:19798'
+  interval: 10
+  interval_limit: 6
+  manual_update_list: []
+  onlyonce: false
+  schedule_report: false
+  secret_key: ''
+  updatable_list: []
+  updatable_notify: true
+  update_cron: ''
+emby_chasing: []
+emby_delete:
+  filepath_mapping: ''
+emby_favourite_symlink: []
+emby_ranking: []
+emby_server:
+- api_key: ''
+  filepath_mapping: ''
+  host: 'http://127.0.0.1:19798'
+  id: <uuid>
+  name: ''
+  public_host: ''
+  switch: false
+  time_delay: 1
+fast_delete_115_dirs: []
+favorite_directory: []
+global_settings:
+  api_token: ''
+  backup_dir: /path/to/your/dir
+  debug_mode: false
+  default_dir: /
+  douban_cookie: ''
+  guest_enabled: false
+  guest_password: ''
+  http_proxy: ''
+  image_proxy: ''
+  password: ''
+  public_address: ''
+  start_delay: 0
+  tmdb_api_key: ''
+  tmdb_domain: api.themoviedb.org
+  tmdb_image_domain: image.tmdb.org
+  username: admin
+hdhive_config:
+  hdhive_accounts: []
+  hdhive_expiry_reminder_enabled: true
+  hdhive_expiry_reminder_interval_hours: 6
+  hdhive_highest_score: 20
+  hdhive_only_official: false
+  hdhive_openapi_checkin_enabled: true
+  hdhive_openapi_checkin_is_gambler: false
+  hdhive_openapi_checkin_next_run_at: ''
+  hdhive_openapi_checkin_notify: true
+  hdhive_pan_types_filter: '115'
+  hdhive_refresh_expires_at: ''
+  hdhive_resource_account_id: ''
+  hdhive_unlock_rate_limit_per_minute: 3
+  hdhive_userid: ''
+  last_expiry_reminder_at: null
+hdhive_subscribe:
+  enable_fallback_search: false
+  force_unlock_official: false
+  max_points: 6
+  movie_filter_keywords: null
+  only_free: false
+  tv_filter_keywords: null
+helper_115:
+  id: ''
+  offline_cids: ''
+  share_cids: ''
+helper_123:
+  cookie: ''
+  parent_ids: ''
+helper_189:
+  parent_ids: ''
+  password: ''
+  username: ''
+helper_alipan:
+  parent_ids: ''
+  refresh_token: ''
+helper_guangya:
+  parent_ids: 根目录:0
+helper_quark:
+  cookie: ''
+  parent_ids: ''
+license: ''
+mask: ''
+media_rule_config:
+- dest_dir: /path/to/your/dir
+  id: <uuid>
+  movie_config:
+    categories: []
+    file_naming_rule: '{{title}} ({{year}}) - {{videoFormat}}.{{edition}}.{{videoCodec}}.{{audioCodec}}-{{releaseGroup}}{{fileExt}}'
+    folder_naming_rule: '{{title}} ({{year}}) {tmdb-{{tmdbid}}}'
+  movie_enabled: true
+  name: 电影归档规则
+  tv_config:
+    categories: []
+    file_naming_rule: '{{title}}.{{year}}.{{season_episode}}.第{{episode}}集.{{videoFormat}}.{{edition}}.{{videoCodec}}-{{releaseGroup}}{{fileExt}}'
+    folder_naming_rule: '{{title}} ({{year}}) {tmdb-{{tmdbid}}}/Season {{season}}'
+  tv_enabled: false
+media_search_history: []
+meta_weight_rules:
+- always_override_blacklist: []
+  always_override_score: 999999
+  always_override_weight: 0
+  always_override_whitelist: []
+  audioCodec:
+    blacklist: []
+    whitelist: []
+  audioCodec_weight: 1
+  color_depth:
+    blacklist: []
+    whitelist: []
+  color_depth_weight: 1
+  custom_attributes: []
+  custom_attributes_blacklist: []
+  custom_attributes_whitelist: []
+  custom_weight: 1
+  dest_file_extract_metadata: false
+  dolby_vision:
+    blacklist: []
+    dolby_vision:
+      description: Dolby Vision
+      name: dolby_vision
+      pattern: ''
+      score: 0
+    dolby_vision_p5:
+      description: Dolby Vision P5
+      name: dolby_vision_p5
+      pattern: ''
+      score: 0
+    dolby_vision_p7:
+      description: Dolby Vision P7
+      name: dolby_vision_p7
+      pattern: ''
+      score: 0
+    dolby_vision_p8:
+      description: Dolby Vision P8
+      name: dolby_vision_p8
+      pattern: ''
+      score: 0
+    whitelist: []
+  dolby_vision_weight: 1
+  dynamic_range:
+    blacklist: []
+    hdr:
+      description: HDR
+      name: hdr
+      pattern: ''
+      score: 0
+    hdr10:
+      description: HDR10
+      name: hdr10
+      pattern: ''
+      score: 0
+    hdr10_plus:
+      description: HDR10+
+      name: hdr10_plus
+      pattern: ''
+      score: 0
+    hlg:
+      description: HLG
+      name: hlg
+      pattern: ''
+      score: 0
+    sdr:
+      description: SDR
+      name: sdr
+      pattern: ''
+      score: 0
+    whitelist: []
+  dynamic_range_weight: 1
+  file_extension:
+    blacklist: []
+    whitelist: []
+  file_extension_weight: 1
+  file_size_blacklist: []
+  file_size_score: 10
+  file_size_weight: 0
+  file_size_whitelist: []
+  frame_rate:
+    blacklist: []
+    whitelist: []
+  frame_rate_weight: 1
+  id: <uuid>
+  movie_rule:
+    codec: 2
+    resolution: 3
+    source: 1
+  name: 默认配置
+  releaseGroup: []
+  releaseGroup_blacklist: []
+  releaseGroup_weight: 1
+  releaseGroup_whitelist: []
+  resourceType:
+    blacklist: []
+    whitelist: []
+  resourceType_weight: 1
+  source_file_extract_metadata: false
+  subtitle:
+    blacklist: []
+    whitelist: []
+  subtitle_weight: 0
+  tv_rule:
+    codec: 2
+    resolution: 3
+    source: 1
+  version_control_delete_invalid_dest_files: false
+  version_control_enabled: false
+  version_control_versions: []
+  videoCodec:
+    blacklist: []
+    whitelist: []
+  videoCodec_weight: 1
+  videoFormat:
+    blacklist: []
+    whitelist: []
+  videoFormat_weight: 1
+music_sync:
+  netease:
+    cookie: ''
+    download_api: ''
+    download_workers: 2
+    emby_api_key: ''
+    emby_host: 'http://127.0.0.1:8096'
+    library_name: ''
+    lyric_api: ''
+    m3u_filepath_mapping: ''
+    match_directories: []
+    match_exclude_words: ''
+    music_quality: lossless
+    playlist_api: ''
+    playlist_detail_api: ''
+    schedule_switch: false
+    schedule_time: ''
+    sync_ids: []
+    url_workers: 2
+    watch_dest_dir: ''
+    watch_source_dir: ''
+    watch_switch: false
+notify_config:
+  telegram:
+    admin_ids: ''
+    api_url: 'https://api.telegram.org'
+    backup_task: false
+    bot_token: ''
+    chat_id: ''
+    cloud_status: false
+    cloud_watcher: false
+    cover_maker: false
+    crack_captcha: false
+    dc_helper: false
+    filter_words: ''
+    mediaserver: false
+    sec_upload: false
+    switch: false
+    symlink_watcher: false
+    sync_task: false
+    telegram_subscribe: false
+    transfer_observer: false
+    transfer_task: false
+    transfer_watcher: false
+    user_id: ''
+  wechat:
+    access_token: null
+    agentid: ''
+    appid: null
+    appsecret: ''
+    backup_task: false
+    cloud_watcher: false
+    corpid: ''
+    cover_maker: false
+    crack_captcha: false
+    dc_helper: false
+    encoding_aeskey: null
+    filter_words: ''
+    mediaserver: false
+    proxy_url: ''
+    sec_upload: false
+    switch: false
+    symlink_watcher: false
+    sync_task: false
+    telegram_subscribe: false
+    touser: ''
+    transfer_observer: false
+    transfer_task: false
+    transfer_watcher: false
+    user_id: ''
+pain: ''
+pain_archive: false
+plex_server: []
+prefessor: false
+rss_proxy: []
+scraping_config:
+  download_image: true
+  download_nfo: true
+  enabled: true
+  image_proxy: ''
+  metadata_mode: missingOnly
+  source: ''
+  write_episode_nfo: true
+  write_season_nfo: true
+  write_tvshow_nfo: true
+secupload_115: []
+secupload_123: []
+self_update:
+  container_name: ''
+settings_115: []
+settings_123: []
+sync_list: []
+telegram_search_channel:
+  channel_115:
+  - cloud_type: channel_115
+    id: GWEB115Push
+    logo: ''
+    name: GWEB115Push
+    switch: true
+  channel_123: []
+  channel_189: []
+  channel_alipan: []
+  channel_guangya: []
+  channel_quark: []
+telegram_search_channel_library:
+  channel_115:
+  - cloud_type: channel_115
+    id: GWEB115Push
+    logo: ''
+    name: GWEB115Push
+    switch: true
+  channel_123: []
+  channel_189: []
+  channel_alipan: []
+  channel_guangya: []
+  channel_quark: []
+telegram_search_history: []
+telegram_subscribe_config: {}
+telegram_subscribe_rule: []
+telegram_subscribe_tasks: []
+theme: dark
+transfer_list:
+- cache_metadata: false
+  chatgpt_recognize: false
+  cover_mode: normal
+  cover_rule: size
+  covered: false
+  delete_dir: true
+  dest_dir: /path/to/your/dir
+  download_image: true
+  download_nfo: true
+  extract_metadata: false
+  failed_dir: ''
+  fill_missing: false
+  follow_update: false
+  force: false
+  force_extract_metadata: false
+  id: <uuid>
+  ignore_keywords:
+  - sample
+  - trailer
+  - bonus
+  - .tmp
+  ignore_suffix: []
+  metadata_delete: false
+  metadata_mode: missingOnly
+  metadata_types:
+    episode_nfo: true
+    episode_thumb: true
+    movie_backdrop: true
+    movie_banner: true
+    movie_clearart: true
+    movie_disc: true
+    movie_logo: true
+    movie_nfo: true
+    movie_poster: true
+    movie_thumb: true
+    season_banner: true
+    season_nfo: true
+    season_poster: true
+    season_thumb: true
+    tv_backdrop: true
+    tv_banner: true
+    tv_clearart: true
+    tv_logo: true
+    tv_nfo: true
+    tv_poster: true
+    tv_thumb: true
+  min_filesize: 0
+  movie_meta_weight_rule_id: ''
+  movie_meta_weight_switch: false
+  name: 归档监控任务
+  restart_observer_on_mounted: false
+  rule_id: <uuid>
+  scan_interval: 300
+  schedule_switch: true
+  source_dir: /path/to/your/dir
+  switch: false
+  symlink_sync_switch: true
+  transfer_type: move
+  tv_meta_weight_rule_id: ''
+  tv_meta_weight_switch: false
+  watch_mode: 轮询模式

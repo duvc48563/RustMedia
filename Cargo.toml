@@ -1,0 +1,54 @@
+[package]
+name = "symedia-rust"
+version = "1.0.60"
+edition = "2021"
+description = "Symedia rewritten in Rust: 115 cloud-drive media library automation with the original web UI"
+license = "MIT"
+
+[[bin]]
+name = "symedia"
+path = "src/main.rs"
+
+[dependencies]
+axum = { version = "0.8", features = ["form", "json", "query"] }
+tower-http = { version = "0.6", features = ["fs", "trace"] }
+tokio = { version = "1", features = ["full"] }
+tokio-stream = { version = "0.1", features = ["sync"] }
+futures-util = "0.3"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_yaml = "0.9"
+chrono = { version = "0.4", features = ["serde"] }
+uuid = { version = "1", features = ["v4", "serde"] }
+rand = "0.8"
+sha2 = "0.10"
+hmac = "0.12"
+base64 = "0.22"
+walkdir = "2"
+once_cell = "1"
+libc = "0.2"
+percent-encoding = "2"
+regex = "1"
+driver115 = { path = "vendor/driver115" }
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls", "gzip", "brotli", "deflate", "multipart"] }
+url = "2"
+# 封面合成：解码 JPEG/PNG/WebP + 逐像素绘制 + 文字栅格化
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "webp", "bmp", "gif"] }
+ab_glyph = "0.2"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+async-stream = "0.3.6"
+# CloudDrive2 gRPC 客户端（proto/clouddrive.proto，v1.2.0）
+tonic = { version = "0.14", default-features = false, features = ["transport", "codegen"] }
+tonic-prost = "0.14"
+prost = "0.14"
+prost-types = "0.14"
+
+[build-dependencies]
+tonic-prost-build = "0.14"
+
+# 纯 Web 应用：不链接 GTK/WebKit，`--screenshot` 走系统里已安装的
+# Chrome/Chromium 无头模式，二进制可以单文件部署。
+
+[profile.release]
+opt-level = 2
+lto = "thin"

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- 缓存控制 -->
+  <meta http-equiv="pragma" content="no-cache" />
+  <meta http-equiv="cache-control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="expires" content="0" />
+
+  <!-- 基础设置 -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Symedia</title>
+
+  <!--
+    Content Security Policy（Report-Only）
+    报告-only 模式不会阻断现有功能，仅用于观察是否存在违规加载，
+    后续可结合违规日志逐步收紧（去掉 unsafe-inline/unsafe-eval、收窄 img/connect 来源等）。
+    object-src 'none'、frame-ancestors 'self'、base-uri 'self' 直接生效，
+    用于纵深防御 Flash/iframe 嵌入与 base 标签注入攻击。
+  -->
+  <meta http-equiv="Content-Security-Policy-Report-Only" content="default-src 'self' data: blob: https: http: ws: wss:; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https: http:; media-src 'self' blob: https: http:; font-src 'self' data:; connect-src 'self' https: http: ws: wss:; object-src 'none'; frame-ancestors 'self'; base-uri 'self'; form-action 'self';" />
+
+  <!-- SEO相关 -->
+  <meta name="Robots" content="noindex,nofollow,noarchive" />
+  <meta name="referrer" content="never" />
+  <meta name="description" content="Symedia" />
+  <meta name="HandheldFriendly" content="True" />
+  <meta name="MobileOptimized" content="320" />
+
+  <!-- 图标设置 -->
+  <link rel="icon" type="image/png" href="/favicon.png" sizes="96x96" />
+  <link rel="shortcut icon" type="image/png" href="/favicon.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="apple-touch-icon" sizes="152x152" href="/apple-touch-icon.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="apple-touch-icon" sizes="167x167" href="/apple-touch-icon.png" />
+
+  <!-- 移动端配置 -->
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Symedia" />
+  <meta name="format-detection" content="telephone=no" />
+
+  <!-- 主题颜色 -->
+  <meta name="msapplication-TileColor" content="#7D34FD" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#28243D" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#F4F5FA" media="(prefers-color-scheme: light)" />
+
+  <!-- 资源预加载 -->
+  <!-- <link rel="stylesheet" type="text/css" href="/loader.css" /> -->
+  <!-- <link rel="preload" href="index.js" as="script"> -->
+
+  <!-- 灵动岛检测相关 -->
+  <meta name="viewport-fit" content="cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+  <style>
+    /* 检测灵动岛的安全区域 */
+    @supports(padding-top: env(safe-area-inset-top)) {
+      :root {
+        --safe-area-inset-top: env(safe-area-inset-top);
+        --safe-area-inset-bottom: env(safe-area-inset-bottom);
+        --safe-area-inset-left: env(safe-area-inset-left);
+        --safe-area-inset-right: env(safe-area-inset-right);
+      }
+    }
+  </style>
+  <!--
+    Telegram 消息正文：后端返回纯文本（前端 linkify 会转义 HTML），
+    卡片里的 .message-content 没有 white-space 规则，换行会被折叠。
+    详情弹窗的 .telegram-message-detail-content 已经自带 pre-line。
+  -->
+  <style>
+    .message-content[data-v-9c39581e] {
+      white-space: pre-line;
+    }
+  </style>
+  <script type="module" crossorigin src="/assets/index-CDbFIva0.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-DeJfA79O.css">
+</head>
+
+<body>
+  <div id="app"></div>
+</body>
+
+</html>

@@ -1,0 +1,30 @@
+# ---- 运行期数据与本地环境（不入库）----
+/target/
+/data/
+/logs/
+/.work/
+
+# 真实配置与签名密钥：只提交 config/config.example.yaml
+/config/config.yaml
+/config/config.yaml.bak-*
+/config/.secret_key
+/config/statistics.json
+/config/*.db
+/config/*.db-*
+
+# 本地打包产物与镜像 tar
+/*.tar
+/*.tar.gz
+/*.tgz
+/*.log
+/shots/now.png
+
+# 通用
+**/*.log
+__pycache__/
+*.pyc
+*-venv/
+.env
+.env.*
+.DS_Store
+Thumbs.db

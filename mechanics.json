@@ -1,0 +1,359 @@
+{
+  "version": 1,
+  "values": [
+    {
+      "name": "default username",
+      "group": "auth",
+      "value": "admin",
+      "source": "core/config/schemas/GlobalSettings.py"
+    },
+    {
+      "name": "default password",
+      "group": "auth",
+      "value": "admin",
+      "source": "core/config/schemas/GlobalSettings.py"
+    },
+    {
+      "name": "session token lifetime",
+      "group": "auth",
+      "value": 43200,
+      "unit": "minutes",
+      "source": "core/config/__init__.py ACCESS_TOKEN_EXPIRE_MINUTES = 30*60*24"
+    },
+    {
+      "name": "api prefix",
+      "group": "api",
+      "value": "/api/v1",
+      "source": "core/config/__init__.py API_V1_URL"
+    },
+    {
+      "name": "api port",
+      "group": "api",
+      "value": 18095,
+      "source": "image ENV PORT"
+    },
+    {
+      "name": "web port",
+      "group": "api",
+      "value": 8095,
+      "source": "image ENV NGINX_PORT"
+    },
+    {
+      "name": "strm extension",
+      "group": "sync",
+      "value": ".strm",
+      "source": "Symedia/utils/strm.py create_strm"
+    },
+    {
+      "name": "strm default mode",
+      "group": "sync",
+      "value": "cloud",
+      "source": "core/config/schemas/SyncConfig.py strm_mode default"
+    },
+    {
+      "name": "strm path encoding",
+      "group": "sync",
+      "value": "only cd2 percent-encodes",
+      "source": "Symedia/utils/strm.py create_strm_link"
+    },
+    {
+      "name": "skip existing strm",
+      "group": "sync",
+      "value": true,
+      "source": "Symedia/utils/strm.py create_strm"
+    },
+    {
+      "name": "symlink copy threshold",
+      "group": "sync",
+      "value": 0,
+      "unit": "MB",
+      "source": "SyncConfig.symlink_size default"
+    },
+    {
+      "name": "metadata ext default",
+      "group": "sync",
+      "value": ".nfo;.jpg;jpeg;.png;.svg;.ass;.srt;.sup;.mp3;.flac;.wav;.aac",
+      "source": "SyncConfig.metadata_ext"
+    },
+    {
+      "name": "default sync cron",
+      "group": "sync",
+      "value": "30 2 * * *",
+      "source": "SyncConfig.sync_time"
+    },
+    {
+      "name": "default sync threads",
+      "group": "sync",
+      "value": 2,
+      "source": "SyncConfig.num_threads"
+    },
+    {
+      "name": "exclude word separator",
+      "group": "sync",
+      "value": ";",
+      "source": "SyncConfig.validate_exclude_words"
+    },
+    {
+      "name": "sync modes",
+      "group": "sync",
+      "value": "常规同步 / 快速同步(115) / 目录树同步 / 目录树同步(123)",
+      "source": "public/assets/sync_task-cY0dpOAN.js"
+    },
+    {
+      "name": "cd2 url suffix rule",
+      "group": "sync",
+      "value": "/static/<url with :// replaced by />/False/",
+      "source": "public/assets/ObserverSettingsView"
+    },
+    {
+      "name": "movie folder naming rule",
+      "group": "archive",
+      "value": "{{title}} ({{year}}) {tmdb-{{tmdbid}}}",
+      "source": "core/config/schemas/MediaRuleConfig.py"
+    },
+    {
+      "name": "movie file naming rule",
+      "group": "archive",
+      "value": "{{title}} ({{year}}) - {{videoFormat}}.{{resourceType}}.{{effect}}.{{edition}}.{{videoCodec}}.{{audioCodec}}-{{releaseGroup}}{{fileExt}}",
+      "source": "core/config/schemas/MediaRuleConfig.py"
+    },
+    {
+      "name": "tv folder naming rule",
+      "group": "archive",
+      "value": "{{title}} ({{year}})/Season {{season}}",
+      "source": "core/config/schemas/MediaRuleConfig.py"
+    },
+    {
+      "name": "default transfer type",
+      "group": "archive",
+      "value": "move",
+      "source": "core/config/schemas/TransferTask.py"
+    },
+    {
+      "name": "default metadata mode",
+      "group": "archive",
+      "value": "missingOnly",
+      "source": "core/config/schemas/TransferTask.py"
+    },
+    {
+      "name": "default min filesize",
+      "group": "archive",
+      "value": 0,
+      "unit": "MB",
+      "source": "core/config/schemas/TransferTask.py"
+    },
+    {
+      "name": "default scan interval",
+      "group": "archive",
+      "value": 60,
+      "unit": "s",
+      "source": "core/config/schemas/TransferTask.py"
+    },
+    {
+      "name": "video extensions",
+      "group": "archive",
+      "value": ".mp4 .mkv .ts .iso .rmvb .rm .avi .mov .mpeg .mpg .wmv .3gp .asf .m4v .flv .m2ts .tp .f4v .mka .strm",
+      "source": "core/config/__init__.py MEDIAEXT"
+    },
+    {
+      "name": "dashboard sse event",
+      "group": "dashboard",
+      "value": "system_status",
+      "source": "public/assets/index-CDbFIva0.js"
+    },
+    {
+      "name": "dashboard sse retry",
+      "group": "dashboard",
+      "value": 5,
+      "unit": "s",
+      "source": "public/assets/index-CDbFIva0.js"
+    },
+    {
+      "name": "dashboard push interval",
+      "group": "dashboard",
+      "value": 2,
+      "unit": "s",
+      "source": "live /api/v1/system/status SSE timing on https://<原版测试部署> (event system_status)"
+    },
+    {
+      "name": "system status payload",
+      "group": "dashboard",
+      "value": "system_usage{cpu_usage,memory_used,memory_total,network{upload_speed,download_speed}}, task_status{link,archive}, disk_usage{used,total,free,percent}, recent_tasks{sync_task,archive_task}",
+      "source": "live /api/v1/system/status sample"
+    },
+    {
+      "name": "task status push interval",
+      "group": "tasks",
+      "value": 1,
+      "unit": "s",
+      "source": "live /api/v1/autosymlink/task_status and /transfer/task_status SSE timing (event task-status)"
+    },
+    {
+      "name": "transfer history push interval",
+      "group": "archive",
+      "value": 3,
+      "unit": "s",
+      "source": "live /api/v1/transfer/transfer_history SSE timing (event transfer-history)"
+    },
+    {
+      "name": "sse ticket ttl",
+      "group": "api",
+      "value": 120,
+      "unit": "s",
+      "source": "POST /api/v1/auth/sse-ticket expires_in"
+    },
+    {
+      "name": "public api routes",
+      "group": "auth",
+      "value": "/login/access-token, /login/wallpapers",
+      "source": "live 401 probe on https://<原版测试部署>"
+    },
+    {
+      "name": "cloud type default",
+      "group": "sync",
+      "value": "cd2",
+      "source": "frontend default + percent-encoded strm link on live instance"
+    },
+    {
+      "name": "dashboard default range",
+      "group": "dashboard",
+      "value": "30d",
+      "source": "public/assets/dashboard-d0vXdmbG.js"
+    },
+    {
+      "name": "size unit step",
+      "group": "dashboard",
+      "value": 1024,
+      "source": "public/assets/dashboard-d0vXdmbG.js"
+    },
+    {
+      "name": "default browse root",
+      "group": "files",
+      "value": "/",
+      "source": "core/config/schemas/GlobalSettings.py default_dir"
+    },
+    {
+      "name": "log line format",
+      "group": "logs",
+      "value": "【{level}】{time} - {content}",
+      "source": "public/assets/logs-C9VH-j7v.js"
+    },
+    {
+      "name": "log buffer lines",
+      "group": "logs",
+      "value": 300,
+      "source": "public/assets/logs-C9VH-j7v.js"
+    },
+    {
+      "name": "queue maxsize",
+      "group": "tasks",
+      "value": 1024,
+      "source": "queue_manager.pyc QueueManager._read_max_size 0x7f0409381fb0 (env SYMEDIA_TASK_QUEUE_MAXSIZE, min 1)"
+    },
+    {
+      "name": "queue put timeout",
+      "group": "tasks",
+      "value": 5,
+      "unit": "s",
+      "source": "queue_manager.pyc QueueManager.add_task 0x7f04092c7ee0"
+    },
+    {
+      "name": "sync worker threads",
+      "group": "tasks",
+      "value": 1,
+      "source": "helper/thread.pyc sync pool; env SYMEDIA_SYNC_THREAD_MAX_WORKERS"
+    },
+    {
+      "name": "task result history",
+      "group": "tasks",
+      "value": 100,
+      "unit": "entries",
+      "source": "queue_manager.pyc QueueManager.finish_task 0x562ba50b5420"
+    },
+    {
+      "name": "task default result",
+      "group": "tasks",
+      "value": "{status:'finished',success:null,message:'处理器未报告业务结果'}",
+      "source": "queue_manager.pyc QueueManager.finish_task 0x562ba50b5420"
+    },
+    {
+      "name": "task statuses",
+      "group": "tasks",
+      "value": "running / queued / unknown",
+      "source": "queue_manager.pyc QueueManager.get_task_status 0x562ba50dc530"
+    },
+    {
+      "name": "task name rule",
+      "group": "tasks",
+      "value": "name|title|Task_{id}",
+      "source": "task_manager.pyc TaskManager.add_task 0x562ba506cc90"
+    },
+    {
+      "name": "task add messages",
+      "group": "tasks",
+      "value": "任务 '{name}' 已在运行或等待中，本次提交已跳过 / 任务 '{name}' 队列已满，未入队 / 任务 '{name}' 已添加到队列",
+      "source": "task_manager.pyc TaskManager.add_task 0x562ba506cc90"
+    },
+    {
+      "name": "time ago format",
+      "group": "tasks",
+      "value": "≥30d N个月前 / ≥7d N周前 / ≥1d N天前 / ≥1h N小时[M分钟前] / ≥1m N分钟前 / else N秒前",
+      "source": "task_manager.pyc TaskManager._format_time_ago 0x562ba50aa700"
+    },
+    {
+      "name": "log rotation max bytes",
+      "group": "logs",
+      "value": 31457280,
+      "unit": "bytes",
+      "source": "log/__init__.pyc LoggerManager.__setup_logger 0x562ba506d7d0"
+    },
+    {
+      "name": "log rotation backups",
+      "group": "logs",
+      "value": 1,
+      "source": "log/__init__.pyc LoggerManager.__setup_logger 0x562ba506d7d0"
+    },
+    {
+      "name": "log file format",
+      "group": "logs",
+      "value": "【%(levelname)s】%(asctime)s - %(message)s",
+      "source": "log/__init__.pyc LoggerManager.__setup_logger 0x562ba506d7d0"
+    },
+    {
+      "name": "log date format",
+      "group": "logs",
+      "value": "%Y-%m-%d %H:%M:%S,%f (millisecond slice)",
+      "source": "log/__init__.pyc LoggerManager.__setup_logger 0x562ba506d7d0"
+    },
+    {
+      "name": "per-task log file",
+      "group": "logs",
+      "value": "{log_file}-{task_id}.log while running, else {log_file}.log",
+      "source": "LogBase.pyc LogBase._log_message 0x562ba5006c80"
+    },
+    {
+      "name": "cloud root inference",
+      "group": "sync",
+      "value": "parent of media dir; last segment is cloud folder name",
+      "source": "CloudDrive2 GetMountPoints（src/cd2.rs）"
+    },
+    {
+      "name": "clouddrive grpc port",
+      "group": "api",
+      "value": 19798,
+      "source": "CloudDrive2 gRPC API guide (cloud_drive_config.port default)"
+    },
+    {
+      "name": "clouddrive auth",
+      "group": "api",
+      "value": "GetToken -> JWT, Authorization: Bearer",
+      "source": "CloudDrive2 gRPC API guide 身份验证"
+    },
+    {
+      "name": "cloud root path rule",
+      "group": "sync",
+      "value": "longest GetMountPoints prefix; last segment = cloud_name",
+      "source": "implemented in src/cd2.rs via clouddrive.proto v1.2.0"
+    }
+  ]
+}

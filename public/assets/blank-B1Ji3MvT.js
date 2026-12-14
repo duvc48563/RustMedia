@@ -1,0 +1,1 @@
+import{a2 as o,k as t,l as n,g as c,x as s}from"./index-CDbFIva0.js";const a={},r={class:"main"};function _(i,l){const e=s("RouterView");return c(),t("div",r,[n(e)])}const d=o(a,[["render",_]]);export{d as default};
